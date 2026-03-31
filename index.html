@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>START no Violão | Todo Dia é Dia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
+        body { background-color: #0a0a0a; color: #fff; line-height: 1.6; overflow-x: hidden; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; position: relative; z-index: 10; }
+        .gold { color: #f1c40f; }
+
+        /* HERO SECTION */
+        .hero { padding: 60px 0 120px; text-align: center; background: radial-gradient(circle, #1a1a1a 0%, #0a0a0a 100%); position: relative; }
+        .headline { font-size: 3rem; font-weight: 900; line-height: 1.1; margin-bottom: 20px; text-transform: uppercase; }
+        
+        .video-wrapper {
+            max-width: 850px; margin: 40px auto; aspect-ratio: 16 / 9; 
+            background: #000; border-radius: 12px; overflow: hidden;
+            box-shadow: 0 0 40px rgba(241, 196, 15, 0.2); border: 2px solid #222;
+        }
+        video { width: 100%; height: 100%; display: block; object-fit: cover; }
+
+        .btn-cta {
+            display: inline-block; background: linear-gradient(135deg, #f1c40f 0%, #d4ac0d 100%);
+            color: #000; padding: 22px 55px; font-size: 1.3rem; font-weight: 900;
+            text-decoration: none; border-radius: 50px; text-transform: uppercase;
+            animation: pulse 2s infinite; margin-top: 10px;
+        }
+
+        /* WAVE DIVIDER */
+        .wave-container { position: relative; width: 100%; height: 100px; margin-top: -100px; z-index: 5; }
+        .wave-container svg { display: block; width: 100%; height: 100px; }
+
+        /* ARGUMENTOS */
+        .arguments { padding: 100px 0; background-color: #111; position: relative; }
+        .grid-args { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin-top: 50px; }
+        .card-arg { background: #0a0a0a; padding: 35px; border-radius: 20px; border: 1px solid #222; text-align: left; }
+        .card-arg h3 { color: #f1c40f; margin-bottom: 15px; font-size: 1.4rem; text-transform: uppercase; }
+
+        /* FAQ */
+        .faq { padding: 100px 0; background: #0a0a0a; }
+        .faq-item { max-width: 800px; margin: 0 auto 30px; text-align: center; background: #111; padding: 30px; border-radius: 15px; border: 1px solid #222; }
+        .faq-item h4 { color: #f1c40f; margin-bottom: 15px; font-size: 1.3rem; }
+
+        /* FOOTER COM QUEBRA DE OBJEÇÃO */
+        footer { background: #000; padding: 60px 0 30px; border-top: 1px solid #222; text-align: center; color: #666; font-size: 0.9rem; }
+        .footer-links { margin-bottom: 20px; }
+        .footer-links a { color: #888; text-decoration: none; margin: 0 15px; transition: 0.3s; font-weight: 700; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 1px; }
+        .footer-links a:hover { color: #f1c40f; }
+        .disclaimer { max-width: 800px; margin: 20px auto 0; font-size: 0.75rem; line-height: 1.4; color: #444; }
+
+        /* PROVA SOCIAL */
+        #social-proof {
+            position: fixed; bottom: 20px; left: 20px; background: #fff; color: #333;
+            padding: 12px 20px; border-radius: 50px; display: flex; align-items: center;
+            gap: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); z-index: 1000;
+            transform: translateX(-150%); transition: 0.5s; font-size: 0.85rem;
+        }
+        #social-proof.active { transform: translateX(0); }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(241, 196, 15, 0.7); }
+            70% { box-shadow: 0 0 0 20px rgba(241, 196, 15, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(241, 196, 15, 0); }
+        }
+
+        @media (max-width: 768px) { 
+            .headline { font-size: 1.8rem; } 
+            .btn-cta { width: 100%; padding: 18px; font-size: 1.1rem; } 
+            .footer-links a { display: block; margin: 15px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="social-proof">
+        <span>🎸</span> <div><strong><span id="name">Lucas</span></strong> acabou de entrar!</div>
+    </div>
+
+    <section class="hero">
+        <div class="container">
+            <p class="gold" style="font-weight: 700; letter-spacing: 2px;">ASSISTA AO VÍDEO ABAIXO:</p>
+            <h1 class="headline">O GUIA COMPLETO PARA <span class="gold">DESTRAVAR</span> NO VIOLÃO</h1>
+            <p style="font-size: 1.2rem; color: #bbb; max-width: 800px; margin: 0 auto;">Descubra como o método "Todo Dia é Dia" remove as barreiras que impedem você de tocar suas músicas favoritas.</p>
+            
+            <div class="video-wrapper">
+                <video controls playsinline>
+                    <source src="video/video.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <a href="SEU_LINK_KIWIFY" class="btn-cta">QUERO O ACESSO IMEDIATO</a>
+        </div>
+    </section>
+
+    <div class="wave-container">
+        <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+            <path fill="#111" d="M0,32L60,42.7C120,53,240,75,360,74.7C480,75,600,53,720,48C840,43,960,53,1080,58.7C1200,64,1320,64,1380,64L1440,64L1440,100L1380,100C1320,100,1200,100,1080,100C960,100,840,100,720,100C600,100,480,100,360,100C240,100,120,100,60,100L0,100Z"></path>
+        </svg>
+    </div>
+
+    <section class="arguments">
+        <div class="container">
+            <h2 style="font-size: 2.5rem; font-weight: 900; margin-bottom: 20px; text-align: center;">
+                POR QUE ESTE MÉTODO <span class="gold">MUDARÁ SEU JOGO?</span>
+            </h2>
+            <div class="grid-args">
+                <div class="card-arg">
+                    <h3>Escolha do Instrumento</h3>
+                    <p>Dicas do Capítulo 1 para você não comprar o violão errado e acabar com dores desnecessárias.</p>
+                </div>
+                <div class="card-arg">
+                    <h3>Afinação Rápida</h3>
+                    <p>Aprenda a deixar seu instrumento pronto em segundos para nunca treinar desafinado.</p>
+                </div>
+                <div class="card-arg">
+                    <h3>Cronograma Prático</h3>
+                    <p>Como organizar apenas 15 minutos por dia para ter resultados reais e constantes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq">
+        <div class="container">
+            <h2 style="margin-bottom: 60px; text-align: center;">
+                QUEBRANDO <span class="gold">SUAS DÚVIDAS:</span>
+            </h2>
+
+            <div class="faq-item">
+                <h4>"Não tenho coordenação motora."</h4>
+                <p>Ninguém nasce com ela. O guia traz os exercícios de "Troca Rápida de Acordes" feitos para criar memória muscular automática.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>"Já sou adulto, ainda dá tempo?"</h4>
+                <p>Música não tem idade. O método é visual justamente para facilitar o aprendizado em qualquer fase da vida.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>"Preciso saber teoria musical?"</h4>
+                <p>Não. Nosso foco é 100% prático. Você vai aprender a tocar primeiro e entender a teoria de forma natural conforme evolui.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>"Em quanto tempo terei resultados?"</h4>
+                <p>Seguindo o cronograma de 15 minutos do Capítulo 3, a maioria dos alunos já consegue tocar sua primeira música nas primeiras semanas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding: 100px 0; background: radial-gradient(circle, #1a1a1a 0%, #0a0a0a 100%); text-align: center;">
+        <div class="container">
+            <div style="background: #111; padding: 50px; border-radius: 30px; border: 2px solid #f1c40f; display: inline-block; width: 100%; max-width: 600px;">
+                <h2 style="font-size: 1.8rem; margin-bottom: 20px;">TODO DIA É DIA DE VIOLÃO</h2>
+                <ul style="text-align: left; list-style: none; margin-bottom: 30px; color: #ccc;">
+                    <li>✅ Guia de Introdução e Anatomia</li>
+                    <li>✅ Fundamentos de Acordes e Ritmo</li>
+                    <li>✅ Leitura de Tablaturas Simplificada</li>
+                    <li>✅ Exercícios de Dedilhado e Coordenação</li>
+                </ul>
+                <div style="font-size: 3.5rem; font-weight: 900;" class="gold">R$ 29,90</div>
+                <p style="margin-bottom: 30px; font-size: 0.9rem; color: #888;">(Preço promocional de lançamento)</p>
+                <a href="SEU_LINK_KIWIFY" class="btn-cta">COMPRAR AGORA</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a >Compra 100% Segura</a>
+                <a >Privacidade Blindada</a>
+                <a >Satisfação Garantida</a>
+            </div>
+            <p>&copy; 2024 Todo Dia é Dia de Violão. Todos os direitos reservados.</p>
+            <div class="disclaimer">
+                Este site não faz parte do Google ou do Facebook. Além disso, este site NÃO é endossado pelo Google ou Facebook de nenhuma maneira. Google e Facebook são marcas comerciais de suas respectivas empresas.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const names = ["Ricardo", "Thiago", "Beatriz", "Marcos", "Juliana", "Felipe", "Gustavo", "Rodrigo", "Amanda"];
+        const proof = document.getElementById('social-proof');
+        const nameSpan = document.getElementById('name');
+
+        function showProof() {
+            if(!nameSpan) return;
+            nameSpan.innerText = names[Math.floor(Math.random() * names.length)];
+            proof.classList.add('active');
+            setTimeout(() => proof.classList.remove('active'), 5000);
+        }
+        
+        setInterval(showProof, 15000);
+        setTimeout(showProof, 3000);
+    </script>
+</body>
+</html>
